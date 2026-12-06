@@ -1,0 +1,22 @@
+{
+  "name": "pz9-mysql-games",
+  "version": "1.0.0",
+  "description": "Практическая работа №9 — подключение MySQL к Node.js",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "init-db": "node init_db.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0"
+  },
+  "keywords": [
+    "mysql",
+    "nodejs",
+    "express",
+    "games"
+  ],
+  "author": "",
+  "license": "ISC"
+}
