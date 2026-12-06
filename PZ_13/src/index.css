@@ -1,0 +1,29 @@
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f5f6f3; color: #101010; line-height: 1.5; padding: 20px; }
+img { max-width: 100%; display: block; }
+
+.app { max-width: 1000px; margin: 0 auto; }
+.app-header { text-align: center; margin-bottom: 30px; padding: 20px; background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+.app-header h1 { font-size: 2rem; color: #3e7c4f; margin-bottom: 8px; }
+
+.item-stats { background: #fff; padding: 20px; border-radius: 16px; margin-bottom: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+.item-stats h2 { margin-bottom: 16px; color: #3e7c4f; }
+.item-stats ul { list-style: none; display: flex; gap: 24px; flex-wrap: wrap; }
+.item-stats li { background: #eef3ea; padding: 12px 20px; border-radius: 10px; font-weight: 500; }
+
+.plant-list__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.plant-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: transform 0.2s, box-shadow 0.2s; }
+.plant-card:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+.plant-card__image { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.plant-card__body { padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+.plant-card__category { font-size: 0.8rem; color: #3e7c4f; font-weight: 600; text-transform: uppercase; }
+.plant-card__title { font-size: 1.2rem; font-weight: 700; }
+.plant-card__description { color: #6f6f6f; font-size: 0.95rem; flex: 1; }
+.plant-card__meta { display: flex; gap: 16px; font-size: 0.85rem; color: #666; }
+.plant-card__status { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; width: fit-content; }
+.plant-card__status.active { background: #dcead8; color: #3e7c4f; }
+.plant-card__status.inactive { background: #fdeaea; color: #c0392b; }
+
+@media (max-width: 600px) { .item-stats ul { flex-direction: column; gap: 8px; } }
