@@ -1,0 +1,2 @@
+mmd файл - mermaid diagram
+drawio - для draw.io сайта

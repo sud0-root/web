@@ -1,0 +1,64 @@
+erDiagram
+  categories {
+    INT id PK
+    VARCHAR(100) name
+    VARCHAR(255) description
+  }
+  products {
+    INT id PK
+    INT category_id FK
+    VARCHAR(150) name
+    DECIMAL(10,2) price
+    TEXT description
+    VARCHAR(255) image
+    INT stock
+  }
+  users {
+    INT id PK
+    VARCHAR(100) name
+    VARCHAR(150) email
+    VARCHAR(30) phone
+    VARCHAR(255) address
+    TIMESTAMP registered_at
+  }
+  order_statuses {
+    INT status_id PK
+    VARCHAR(40) title
+  }
+  orders {
+    INT id PK
+    INT user_id FK
+    INT status_id FK
+    DATETIME created_at
+    VARCHAR(255) delivery_address
+  }
+  order_items {
+    INT item_id PK
+    INT product_id FK
+    INT order_id FK
+    INT quantity
+    DECIMAL(10,2) unit_price
+  }
+  reviews {
+    INT review_id PK
+    INT user_id FK
+    INT product_id FK
+    INT rating
+    TEXT comment
+    DATETIME created_at
+  }
+  wishlist {
+    INT wishlist_id PK
+    INT product_id FK
+    INT user_id FK
+    DATETIME added_at
+  }
+  categories ||--o{ products : "Категория содержит много товаров"
+  products ||--o{ wishlist : "Товар в списке желаний"
+  users ||--o{ wishlist : "Пользователь имеет список желаний"
+  users ||--o{ orders : "Пользователь оформляет заказы"
+  order_statuses ||--o{ orders : "Статус применяется к заказам"
+  orders ||--o{ order_items : "Заказ содержит позиции"
+  products ||--o{ order_items : "Товар в позициях заказа"
+  users ||--o{ reviews : "Пользователь пишет отзывы"
+  products ||--o{ reviews : "У товара есть отзывы"
