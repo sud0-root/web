@@ -1,0 +1,16 @@
+{
+  "name": "pz6-node-server",
+  "version": "1.0.0",
+  "description": "Практическая работа №6 — создание первого сервера на Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "server"
+  ],
+  "author": "",
+  "license": "ISC"
+}
