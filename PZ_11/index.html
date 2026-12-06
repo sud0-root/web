@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Персонажи Рик и Морти</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧪 Персонажи «Рик и Морти»</h1>
+      <p class="subtitle">Практическая работа №11 — Fetch API + async/await</p>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Поиск по имени..." />
+      <button id="reload" class="btn">Обновить</button>
+    </div>
+
+    <div id="error" class="error" style="display: none;"></div>
+    <div id="loading" class="loading" style="display: none;">Загрузка...</div>
+
+    <div id="characters" class="characters-grid"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
